@@ -158,3 +158,13 @@ Built and maintained by [NextEleven](https://github.com/seanebones-lang).
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+---
+
+## Built by NextEleven
+
+This monorepo is open source under the MIT license. NextEleven also builds
+**FirstRing**, a managed AI front desk that answers your business's calls,
+books appointments, and sends you a summary after every call — set up and
+managed for you, from $49/month plus setup:
+**[nexteleven.dev/frontdesk](https://www.nexteleven.dev/frontdesk)**
